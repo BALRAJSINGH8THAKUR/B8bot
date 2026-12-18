@@ -52,3 +52,7 @@ def run():
     }
     with open("trade_log.json", "a", encoding="utf-8") as f:
         f.write(json.dumps(entry) + "\n")
+
+
+if __name__ == "__main__":
+    run()
