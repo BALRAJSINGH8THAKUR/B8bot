@@ -15,8 +15,8 @@ SYMBOLS = {
 }
 
 def get_telegram_config():
-    token = os.getenv("BOT_TOKEN", "AAFEkZW946xqXpEk65RveUwOt4lUv-ISdOY").strip()
-    chat_id = os.getenv("CHAT_ID", "9259551909").strip()
+    token = os.getenv("BOT_TOKEN", "").strip()
+    chat_id = os.getenv("CHAT_ID", "").strip()
     if not token or not chat_id:
         raise RuntimeError("Missing BOT_TOKEN or CHAT_ID environment variables.")
     return token, chat_id
